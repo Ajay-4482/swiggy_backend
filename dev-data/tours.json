@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Everest Base Camp Trek",
+    "duration": 14,
+    "maxGroupSize": 12,
+    "difficulty": "hard",
+    "price": 1500,
+    "summary": "Trek to the base of the world’s highest mountain.",
+    "description": "A challenging adventure in the Himalayas with breathtaking views and cultural experiences.",
+    "imageCover": "everest.jpg",
+    "startLocation": {
+      "description": "Lukla, Nepal",
+      "coordinates": [86.7226, 27.6878]
+    },
+    "ratingsAverage": 4.8,
+    "ratingsQuantity": 120
+  },
+  {
+    "id": 2,
+    "name": "Safari in Serengeti",
+    "duration": 7,
+    "maxGroupSize": 10,
+    "difficulty": "medium",
+    "price": 2200,
+    "summary": "Witness the Great Migration and wild animals in their natural habitat.",
+    "description": "Explore Tanzania’s famous Serengeti National Park with experienced guides.",
+    "imageCover": "serengeti.jpg",
+    "startLocation": {
+      "description": "Arusha, Tanzania",
+      "coordinates": [36.68299, -3.38693]
+    },
+    "ratingsAverage": 4.9,
+    "ratingsQuantity": 85
+  },
+  {
+    "id": 3,
+    "name": "Amazon Rainforest Expedition",
+    "duration": 10,
+    "maxGroupSize": 8,
+    "difficulty": "hard",
+    "price": 1800,
+    "summary": "Explore the world’s largest rainforest and its biodiversity.",
+    "description": "A guided expedition through the Amazon, spotting wildlife and visiting native communities.",
+    "imageCover": "amazon.jpg",
+    "startLocation": {
+      "description": "Manaus, Brazil",
+      "coordinates": [-60.025, -3.101]
+    },
+    "ratingsAverage": 4.7,
+    "ratingsQuantity": 64
+  },
+  { "id": 4, "a": "hello" },
+  { "id": 5, "a": "hello", "name": "Goa", "price": 1200 },
+  { "id": 6, "a": "hello", "name": "Goa", "price": 1200 },
+  { "id": 7, "a": "hello", "name": "goa", "price": 1200 },
+  { "id": 8, "a": "hello", "name": "goa" },
+  { "id": 9, "a": "hello", "name": "goa" },
+  { "id": 10, "a": "hello", "name": "goa" },
+  { "id": 11, "a": "hello", "name": "goa" },
+  { "id": 12, "a": "hello", "name": "goa" }
+]
